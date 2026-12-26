@@ -1,29 +1,11 @@
+## 👋 Hi, I'm lzt404
 
+[English](README.md) | [简体中文](README_zh.md)
 
-## **👋 Hi here**
-[简体中文](https://github.com/lzt404) | [English](README_en.md) | [日语](https://github.com/lzt404)
+My interests are broad, including but not limited to LLM, VLA, embedded systems, FPGA, PCB design, computer vision, as well as vLLM, SGLang, Node.js, Go, Python, C++, Qt, and more.
 
+Currently, I mainly develop and maintain EasyCLIProxyAPI — an AI reverse proxy tool based on CLIProxyAPI. I also fix bugs for CLIProxyAPI.
 
-方向: **计算机体系结构**，**数字IC**，**操作系统**，**嵌入式**，**FPGA**
-
-电航学社:[https://github.com/dlmu-dhxs](https://github.com/dlmu-dhxs)
-
-主页: [https://www.lzt404.cn/](https://www.lzt404.cn/)
-
-**E-mail**: lzt404@foxmail.com
-
-正在尝试成为EE and CS 的魔法师。
+If you'd like to get in touch, my **E-mail** is: lzt404@foxmail.com
 
 [![lzt404's GitHub Stats](https://readmestats.999857.xyz/api?username=lzt404&show_icons=true&hide=contribs,prs&include_all_commits=true&bg_color=30,fcb590,e46454&title_color=fff&text_color=fff&icon_color=fff)](https://github.com/PencilNavigator/easystats)
-
-### ⚡ 我的技术栈 | My Tech Stack
-
-* ![verilog](https://img.shields.io/badge/-Verilog-8985F0.svg)  ![c](https://img.shields.io/badge/-C/C++-red?logo=c&logoColor=ffffff) ![python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=ffffff) ![ARM Assembly](https://img.shields.io/badge/ARM-Assembly-0091BD?logo=arm&logoColor=white&style=flat) ![RISC-V Assembly](https://img.shields.io/badge/RISC--V-Assembly-000000?logo=riscv&logoColor=white&style=flat) 
-
-* ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white&style=flat) ![HiSilicon](https://img.shields.io/badge/HiSilicon-FF0000?logoColor=white&style=flat) ![Linux Embedded](https://img.shields.io/badge/Linux-Embedded-000000?logo=linux&logoColor=white&style=flat) ![RT-Thread](https://img.shields.io/badge/RT--Thread-Embedded-FF6F61?logo=rt-thread&logoColor=white&style=flat) ![vivado](https://img.shields.io/badge/-Vivado-FF1010.svg?logo=xilinx&logoColor=ffffff) ![lceda](https://img.shields.io/badge/-立创EDA-5070F0.svg)
-
-* ![Jetson Nano](https://img.shields.io/badge/Jetson_Nano-AI_Edge_Computing-76B900?logo=nvidia&logoColor=white&style=flat) ![Ascend](https://img.shields.io/badge/Ascend-AI_Processor-FF0000?logo=huawei&logoColor=white&style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?logo=pytorch&logoColor=white&style=flat) ![YOLO](https://img.shields.io/badge/YOLO-Object_Detection-00FFFF?logo=yolo&logoColor=black&style=flat)
-
-* ![TCP/IP](https://img.shields.io/badge/TCP/IP-Internet_Protocol_Stack-0078D7?logo=internet-explorer&logoColor=white&style=flat) ![LWIP](https://img.shields.io/badge/LWIP-Lightweight_IP-0078D7?logo=internet-explorer&logoColor=white&style=flat)
-
-<img align="right" src="https://komarev.com/ghpvc/?username=lzt404&color=green">
